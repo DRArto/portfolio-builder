@@ -1,0 +1,45 @@
+{
+    "bio": "I build small, tested tools that solve one problem well, and I ship one original project every day.",
+    "email": "asha@example.com",
+    "experience": [
+        {
+            "organisation": "GitHub",
+            "period": "2026",
+            "role": "Open-source contributor",
+            "summary": "Publishing one original, tested project per day."
+        }
+    ],
+    "links": {
+        "GitHub": "https://github.com/example"
+    },
+    "location": "Jaipur, India",
+    "name": "Asha Verma",
+    "projects": [
+        {
+            "description": "Browse, search and order books from the command line.",
+            "tags": [
+                "python",
+                "cli"
+            ],
+            "title": "Online Bookstore",
+            "url": "https://github.com/example/online-bookstore"
+        },
+        {
+            "description": "Category quizzes with streak scoring and a missed-question review.",
+            "tags": [
+                "python",
+                "games"
+            ],
+            "title": "Quiz Application",
+            "url": "https://github.com/example/quiz-app"
+        }
+    ],
+    "role": "Python Developer",
+    "skills": [
+        "Python",
+        "HTML",
+        "Testing",
+        "Git"
+    ],
+    "theme": "dark"
+}
